@@ -1,0 +1,6 @@
+{
+  "name": "Pharmadeal",
+  "description": "B2B Medicine Wholesaler & Retailer Marketplace featuring Document KYC, Admin Approvals, AI Box Scanner for fast product listing, Product Comparison, Party-wise Sales Analytics, and Ads Management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
